@@ -1,0 +1,8 @@
+"Category","Pathways","Significant_primary","Significant_sensitivity","Consistent_enrichment"
+"BBB",20,1,1,0
+"ECM",25,1,0,0
+"Inflammation",76,0,1,0
+"Vascular",81,0,0,0
+"Endothelial",55,0,0,0
+"Hypoxia_oxidative_stress",34,0,0,0
+"Transport_permeability",13,0,0,0
